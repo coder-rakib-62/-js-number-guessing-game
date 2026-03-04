@@ -1,0 +1,57 @@
+* {
+  margin: 0;
+  padding: 0;
+  outline: 0;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #aedefc;
+}
+h2 {
+  font-size: 25px;
+  font-weight: 500;
+  color: #000;
+}
+input {
+  width: 100%;
+  outline: none;
+  border: none;
+  height: 40px;
+}
+button {
+  padding: 10px 25px;
+  background: #aedefc;
+  border-radius: 5px;
+  border: 1px solid black;
+}
+button:active {
+  transform: scale(1.1);
+}
+.main {
+  width: 500px;
+  padding: 10px;
+  border-radius: 5px;
+  background: #fff;
+  border: 1px solid black;
+}
+
+.player2Div {
+  display: none;
+}
+.buttonDiv {
+  display: flex;
+  justify-content: end;
+}
+h3 {
+  font-size: 35px;
+  color: #000;
+  text-align: center;
+}
+.winner {
+  display: none;
+}

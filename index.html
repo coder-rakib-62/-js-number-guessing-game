@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <h1>Guess the Number</h1>
+    <h2>Player-1</h2>
+    <div class="main">
+      <div class="player1Div">
+        <input class="player1Input" placeholder="Player No 1 " type="number" />
+
+        <div class="buttonDiv">
+          <button onclick="handlePlayerOne()">Go</button>
+        </div>
+      </div>
+      <div class="player2Div">
+        <input
+          class="playerTwoInput"
+          placeholder="Player No 2 "
+          type="number"
+        />
+        <div class="buttonDiv">
+          <button onclick="handlePlayerTwo()">Guess</button>
+        </div>
+      </div>
+    </div>
+    <div class="winner">
+      <h3></h3>
+      <img
+        src="https://media.tenor.com/bbNw3cWxkKoAAAAM/wednesday-morning-happy-dance.gif"
+        alt=""
+      />
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
